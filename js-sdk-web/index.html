@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WireLog JS SDK Demo</title>
+    <script src="https://YOUR_HOST/public/wirelog.js"
+            data-key="pk_YOUR_PUBLIC_KEY"
+            data-host="https://YOUR_HOST"></script>
+    <style>
+        body { font-family: monospace; background: #0a0a0a; color: #00ff88; padding: 2rem; }
+        button { background: transparent; color: #00ff88; border: 1px solid #00ff88; padding: 0.5rem 1rem; cursor: pointer; font-family: monospace; margin: 0.25rem; }
+        button:hover { background: #00ff88; color: black; }
+        #log { margin-top: 1rem; padding: 1rem; border: 1px solid #1d2a20; white-space: pre-wrap; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <h1>WireLog JS SDK Demo</h1>
+    <p>The SDK auto-tracked a <code>page_view</code> when this page loaded.</p>
+
+    <h2>Manual Events</h2>
+    <button onclick="trackClick('signup')">Track Signup</button>
+    <button onclick="trackClick('purchase')">Track Purchase</button>
+    <button onclick="trackClick('feature_used')">Track Feature Used</button>
+    <button onclick="doIdentify()">Identify User</button>
+    <button onclick="doFlush()">Flush Queue</button>
+
+    <div id="log">Event log:</div>
+
+    <script>
+        function log(msg) {
+            document.getElementById('log').textContent += '\n' + new Date().toISOString().slice(11, 19) + ' ' + msg;
+        }
+
+        function trackClick(eventType) {
+            wl.track(eventType, {source: 'demo_button', page: window.location.pathname});
+            log('Tracked: ' + eventType);
+        }
+
+        function doIdentify() {
+            wl.identify('demo_user@example.com', {email: 'demo_user@example.com', plan: 'free'});
+            log('Identified: demo_user@example.com');
+        }
+
+        function doFlush() {
+            wl.flush();
+            log('Flushed event queue');
+        }
+
+        log('Page loaded. SDK initialized with auto page_view tracking.');
+    </script>
+</body>
+</html>

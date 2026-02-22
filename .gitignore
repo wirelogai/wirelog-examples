@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Env
+.env
+.env.local
+
+# Dependencies (examples may have local installs)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Misc
+*.bak
+*.tmp
