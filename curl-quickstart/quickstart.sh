@@ -4,7 +4,7 @@ set -euo pipefail
 # WireLog curl quickstart
 # Set WIRELOG_PK, WIRELOG_SK, and optionally WIRELOG_HOST before running.
 
-HOST="${WIRELOG_HOST:-https://wirelog.ai}"
+HOST="${WIRELOG_HOST:-https://api.wirelog.ai}"
 PK="${WIRELOG_PK:?Set WIRELOG_PK to your public key (pk_...)}"
 SK="${WIRELOG_SK:?Set WIRELOG_SK to your secret key (sk_...)}"
 

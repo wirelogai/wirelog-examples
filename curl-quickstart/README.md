@@ -7,7 +7,7 @@ Zero-dependency getting started with WireLog. Just curl.
 ```bash
 export WIRELOG_PK="pk_your_public_key"
 export WIRELOG_SK="sk_your_secret_key"
-export WIRELOG_HOST="https://wirelog.ai"
+export WIRELOG_HOST="https://api.wirelog.ai"
 ```
 
 ## Run

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-HOST="${WIRELOG_HOST:-https://wirelog.ai}"
+HOST="${WIRELOG_HOST:-https://api.wirelog.ai}"
 PK="${WIRELOG_PK:?Set WIRELOG_PK to your public key}"
 SK="${WIRELOG_SK:?Set WIRELOG_SK to your secret key}"
 
