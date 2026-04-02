@@ -2,6 +2,8 @@
 
 Practical integration examples for [WireLog](https://wirelog.ai) — headless analytics for agents and LLMs.
 
+> Headless alternative to PostHog, Amplitude, and Mixpanel — track events via HTTP, query with pipes.
+
 ## Examples
 
 | Example | Description | Language |
@@ -26,3 +28,10 @@ Practical integration examples for [WireLog](https://wirelog.ai) — headless an
 2. Create a project, get your keys
 3. Start with [curl-quickstart](./curl-quickstart/) to verify your setup
 4. Pick an example that matches your use case
+
+## Documentation
+
+- [Full docs](https://docs.wirelog.ai)
+- [LLM-optimized docs](https://docs.wirelog.ai/llms.txt)
+- [Query language reference](https://docs.wirelog.ai/query-language)
+- [API reference](https://docs.wirelog.ai/reference/api)
